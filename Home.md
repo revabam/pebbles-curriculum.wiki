@@ -15,6 +15,9 @@ Gets all of the topic objects associated with the curriculum of the given ID.
 ### GET /subtopics/{id}
 Gets all of the subtopic objects associated with the curriculum of the given ID.
 
+## Entity Relationship Diagram
+![CurriculumERD](https://docs.google.com/drawings/d/e/2PACX-1vQad1PK7L0VPw9taDULe6BmjDK6NTrR2ioi6BIwh-C-wx0DL5Dtl8mpTfO1jZ4uC78Bojyv-Xj2IRrk/pub?w=960&h=720)
+
 ### POST /
 Adds the curriculum object in the request body to the database.
 

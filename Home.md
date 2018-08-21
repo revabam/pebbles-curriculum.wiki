@@ -1,5 +1,5 @@
 # Welcome to the pebbles-curriculum wiki!
-The Curriculum Service application for the Pebbles Microservice Ecosystem
+The Curriculum Service application for the Pebbles Microservice Ecosystem.  Provides an API for creating, viewing and editing the curriculums that are utilized by the BAM client.
 
 ## End Points
 
@@ -14,9 +14,6 @@ Gets all of the topic objects associated with the curriculum of the given ID.
 
 ### GET /subtopics/{id}
 Gets all of the subtopic objects associated with the curriculum of the given ID.
-
-## Entity Relationship Diagram
-![CurriculumERD](https://docs.google.com/drawings/d/e/2PACX-1vQad1PK7L0VPw9taDULe6BmjDK6NTrR2ioi6BIwh-C-wx0DL5Dtl8mpTfO1jZ4uC78Bojyv-Xj2IRrk/pub?w=960&h=720)
 
 ### POST /
 Adds the curriculum object in the request body to the database.
@@ -40,3 +37,6 @@ Checks if the subtopic object in the request body relates to a subtopic object i
 Checks if the topic object in the request body relates to a topic object in the database, and if it does it attaches it to the given curriculum on the given week.  Else it returns an HTTP status code of 404.
 
 ***
+
+## Entity Relationship Diagram
+![CurriculumERD](https://docs.google.com/drawings/d/e/2PACX-1vQad1PK7L0VPw9taDULe6BmjDK6NTrR2ioi6BIwh-C-wx0DL5Dtl8mpTfO1jZ4uC78Bojyv-Xj2IRrk/pub?w=960&h=720)

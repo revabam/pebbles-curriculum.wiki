@@ -97,4 +97,4 @@ Returns a topic from the database with the requested id.
 **
 
 ## Entity Relationship Diagram
-![CurriculumERD](https://docs.google.com/drawings/d/e/2PACX-1vQad1PK7L0VPw9taDULe6BmjDK6NTrR2ioi6BIwh-C-wx0DL5Dtl8mpTfO1jZ4uC78Bojyv-Xj2IRrk/pub?w=960&h=720)
+![CurriculumERD](https://docs.google.com/drawings/d/1LuVIDgTKpY5StRGqwBUtxrwNzUkSt-7BvamXhnB4Agc)

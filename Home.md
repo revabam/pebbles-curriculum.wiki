@@ -1,21 +1,21 @@
 # Welcome to the pebbles-curriculum wiki!
 The Curriculum Service application for the Pebbles Microservice Ecosystem.  Provides an API for creating, viewing and editing the curriculums that are utilized by the BAM client.
 
-**## End Points**
-**~Http method**
+# **## End Points**
+# **~Http method**
 
-###/curriculums
-~Get
+## ###/curriculums
+### ~Get
 Returns all curriculums currently in the database.
 
-~Post
+### ~Post
 Saves a new curriculum to the database and returns the saved curriculum.
 
-~Put
+### ~Put
 Updates a curriculum that is already saved to the database, then returns the updated curriculum.
 
 ###/curriculums/{id}
-~Get
+### ~Get
 Returns a curriculum in the database with by its id. 
 **
 

@@ -5,7 +5,18 @@ The Curriculum Service application for the Pebbles Microservice Ecosystem.  Prov
 **~Http method**
 
 ###/curriculums
+~Get
+Returns all curriculums currently in the database.
 
+~Post
+Saves a new curriculum to the database and returns the saved curriculum.
+
+~Put
+Updates a curriculum that is already saved to the database, then returns the updated curriculum.
+
+###/curriculums/{id}
+~Get
+Returns a curriculum in the database with by its id. 
 **
 
 ## Entity Relationship Diagram

@@ -14,7 +14,7 @@ Saves a new curriculum to the database and returns the saved curriculum.
 ### ~Put
 Updates a curriculum that is already saved to the database, then returns the updated curriculum.
 
-###/curriculums/{id}
+## ###/curriculums/{id}
 ### ~Get
 Returns a curriculum in the database with by its id. 
 **

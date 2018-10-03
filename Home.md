@@ -17,6 +17,20 @@ Updates a curriculum that is already saved to the database, then returns the upd
 ## ###/curriculums/{id}
 ### ~Get
 Returns a curriculum in the database with by its id. 
+
+## /curriculum/days
+### ~Get
+Returns all days within the database.
+
+### ~Post
+Saves a new day within the database, then returns the saved day.
+
+### ~Put
+Updates a day that is in the database, then returns the updated day.
+
+## ###/curriculums/days/{curriculumWeekId}/{dayNum}
+### ~Get
+Returns a day based off of its weekId and dayNum.
 **
 
 ## Entity Relationship Diagram

@@ -31,6 +31,39 @@ Updates a day that is in the database, then returns the updated day.
 ## ###/curriculums/days/{curriculumWeekId}/{dayNum}
 ### ~Get
 Returns a day based off of its weekId and dayNum.
+
+## ###/curriculums/days/{id}
+### ~Delete 
+Deletes an curriculum from the database with the id passed in.
+### ~Get
+Returns the curriculum with the given id.
+
+## /curriculum/weeks
+### ~Get
+Returns all weeks within the database.
+
+### ~Post
+Saves a new week within the database, then returns the saved week.
+
+### ~Put
+Updates a week that is in the database then returns the updated week.
+
+## ##/curriculum/weeks/{id}
+## ~Delete
+Deletes a week from the database with the given id.
+
+## ~Get
+Returns the week from the database with the given id.
+
+## ##/curriculum/weeks/{id}/{week}
+### ~Get
+Returns the week from the database with the given week number and id.
+
+## ##/subtopic
+### ~Get
+Retrieves all subtopics from the database.
+### ~Post
+Saves a new subtopic to the database.
 **
 
 ## Entity Relationship Diagram

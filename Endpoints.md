@@ -1,3 +1,17 @@
+# Curriculum Controller
+### Get
+### Get
+### Post
+### Put
+
+# Curriculum Day Controller
+
+# Curriculum Week Controller
+
+# Subtopic Controller
+
+# Topic Controller Controller
+
 ### ##/curriculums
 ### ~Get
 Returns all curriculums currently in the database.

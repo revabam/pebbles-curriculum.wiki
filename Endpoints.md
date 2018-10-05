@@ -7,6 +7,7 @@ Returns curriculum by its id.
 Saves a new curriculum to the database and returns the saved curriculum.
 ### [Put] - /curriculums
 Updates a curriculum that is already saved to the database, then returns the updated curriculum.
+
 # Curriculum Day Controller
 ### [Get] -/curriculums/days
 Returns all curriculum days
@@ -20,7 +21,20 @@ Returns a curriculum with id and day number
 Deletes a curriculum day with id
 ### [Get] -/curriculums/days{id}
 Returns a curriculum with id
+
 # Curriculum Week Controller
+### [Get] - /curriculums/weeks
+Returns all available curriculums by week.
+### [Get] - /curriculums/weeks/{id}
+Returns curriculum by its corresponding id.
+### [Get] - /curriculums/weeks/{id}/{week}
+Returns curriculum by its id and week id.
+### [Post] - /curriculums/weeks
+Saves a new curriculum week to the database.
+### [Put] - /curriculums/weeks
+Updates a curriculum week that is already saved to the database.
+### [Delete] - /curriculums/weeks/{id}
+Deletes a curriculum week by its corresponding week id.
 
 # Subtopic Controller
 

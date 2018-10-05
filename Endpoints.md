@@ -46,6 +46,13 @@ Creates a subtopic.
 ### [Post] - /subtopic/day
 Creates a subtopic for a day.
 
+### [Put] - /subtopic/day
+Updates a subtopic by the corresponding day id.
+### [Delete] - /subtopic/day/{id}
+Deletes a subtopic by its corresponding day's id.
+### [Delete] - /subtopic/{id}
+Deletes a subtopic by its corresponding subtopic id.
+
 # Topic Controller Controller
 
 ### ##/curriculums

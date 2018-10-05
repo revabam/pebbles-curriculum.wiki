@@ -1,9 +1,12 @@
 # Curriculum Controller
-### Get
-### Get
-### Post
-### Put
-
+### [Get] - /curriculums
+Returns all available curriculums
+### [Get] - /curriculums/{id}
+Returns curriculum by its id.
+### [Post] - /curriculums
+Saves a new curriculum to the database and returns the saved curriculum.
+### [Put] - /curriculums
+Updates a curriculum that is already saved to the database, then returns the updated curriculum.
 # Curriculum Day Controller
 
 # Curriculum Week Controller

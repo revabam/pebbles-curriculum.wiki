@@ -10,17 +10,17 @@ Updates a curriculum that is already saved to the database, then returns the upd
 
 # Curriculum Day Controller
 ### [Get] -/curriculums/days
-Returns all curriculum days
-### [Post] -/curriculums/days
-Adds a curriculum day
-### [Put] -/curriculums/days
-Updates a curriculum day
+Returns all curriculum days.
 ### [Get] -/curriculums/days{curriculumWeekId}/{dayNum}
-Returns a curriculum with id and day number
-### [Delete] -/curriculums/days{id}
-Deletes a curriculum day with id
+Returns a curriculum with id and day number.
 ### [Get] -/curriculums/days{id}
-Returns a curriculum with id
+Returns a curriculum with id.
+### [Post] -/curriculums/days
+Creates a curriculum for a day.
+### [Put] -/curriculums/days
+Updates a curriculum for a day.
+### [Delete] -/curriculums/days{id}
+Deletes a curriculum day with id.
 
 # Curriculum Week Controller
 ### [Get] - /curriculums/weeks
@@ -37,6 +37,14 @@ Updates a curriculum week that is already saved to the database.
 Deletes a curriculum week by its corresponding week id.
 
 # Subtopic Controller
+### [Get] - /subtopic 
+Returns all subtopics.
+### [Get] - /subtopic/day
+Returns all subtopics for a day.
+### [Post] - /subtopic 
+Creates a subtopic.
+### [Post] - /subtopic/day
+Creates a subtopic for a day.
 
 # Topic Controller Controller
 

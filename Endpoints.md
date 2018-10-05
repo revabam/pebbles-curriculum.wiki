@@ -19,7 +19,7 @@ Returns a curriculum with id and day number
 ### [Delete] -/curriculums/days{id}
 Deletes a curriculum day with id
 ### [Get] -/curriculums/days{id}
-Returns all curriculum days
+Returns a curriculum with id
 # Curriculum Week Controller
 
 # Subtopic Controller

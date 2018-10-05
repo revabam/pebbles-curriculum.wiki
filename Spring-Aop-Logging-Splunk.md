@@ -3,6 +3,7 @@ In order to keep track of the events taking place within our application, we use
 
 # Splunk
 What is Splunk?
+
 Splunk is a software platform used to capture data logs and allows you to search, analyze and visualize the machine-generated data gathered from the websites, application, sensors, devices etc. Splunk solves the problem of reading/understanding big data. We chose splunk over other analyzing tools such as ELK, Logstash, etc. because:
 * It allows json, .csv as data input.
 * It accurately predicts necessary resources for scaling up.

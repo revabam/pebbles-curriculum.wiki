@@ -1,7 +1,7 @@
 # Welcome to the pebbles-curriculum wiki!
 The Curriculum Service application for the Pebbles Microservice Ecosystem.  Provides an API for creating, viewing and editing the curriculums that are utilized by the BAM client.
 
-## ## End Points
+<h1> Http Endpoints </h1>
 ## ~Http method
 
 ### ##/curriculums
